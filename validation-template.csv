@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,CSV loads 24 records,24 records loaded successfully,PASS,evidence/validation-log.txt
+T02,Missing or empty input,Missing file detected,FileNotFoundError detected,PASS,evidence/validation-log.txt
+T03,Constraint violation,Invalid severity rejected,Synthetic value critical rejected,PASS,evidence/validation-log.txt
